@@ -1,0 +1,80 @@
+{
+  "app_name": "Notice 101",
+  "notices": {
+    "title": "Notices",
+    "mark_all_read": "Mark all read",
+    "new_badge": "New",
+    "unread_count": "{} unread",
+    "all_caught_up_badge": "All read",
+    "filters": {
+      "all": "All",
+      "unread": "Unread"
+    },
+    "categories": {
+      "all": "All categories",
+      "classes": "Classes",
+      "exams": "Exams",
+      "general": "General"
+    },
+    "empty": {
+      "title": "No notices yet",
+      "subtitle": "New notices from your school show up here",
+      "unread_title": "You're all caught up",
+      "unread_subtitle": "You have read every notice for now.",
+      "category_title": "No notices in this category",
+      "category_subtitle": "Try switching filters to see other school notices."
+    },
+    "error": {
+      "title": "Couldn't load notices",
+      "subtitle": "Check your connection and try again.",
+      "retry": "Retry"
+    },
+    "snackbar": {
+      "mark_read_failed": "Couldn't mark as read",
+      "mark_unread_failed": "Couldn't mark as unread",
+      "mark_all_failed": "Couldn't mark all notices as read",
+      "marked_read": "Marked as read",
+      "marked_unread": "Marked as unread",
+      "marked_all_read": "All notices marked as read",
+      "attachment_opened": "Opening {}",
+      "attachment_failed": "Couldn't open attachment link",
+      "retry": "RETRY",
+      "undo": "UNDO"
+    },
+    "swipe": {
+      "mark_read": "Mark read",
+      "mark_unread": "Mark unread"
+    },
+    "accessibility": {
+      "unread_notice": "Unread notice",
+      "read_notice": "Read notice",
+      "expand_notice": "Tap to expand notice",
+      "collapse_notice": "Tap to collapse notice",
+      "open_attachment": "Open attachment",
+      "switch_language": "Switch language",
+      "toggle_theme": "Toggle theme",
+      "debug_tools": "Developer mock API tools"
+    },
+    "debug": {
+      "title": "Mock API Controls",
+      "subtitle": "Simulate network states cleanly without random failures.",
+      "fail_next_load": "Fail next load once",
+      "fail_next_load_desc": "Triggers error state on next refresh or load, then auto-resets.",
+      "fail_next_save": "Fail next save once",
+      "fail_next_save_desc": "Triggers rollback + Retry snackbar on next read/mark-all, then auto-resets.",
+      "empty_next_load": "Return empty list once",
+      "empty_next_load_desc": "Simulates empty state on next load, then auto-resets.",
+      "load_delay": "Loading delay (5s brief requirement)",
+      "load_delay_desc": "Enabled = 5 seconds (for skeleton verification), Disabled = 0.5 seconds.",
+      "reset_read_states": "Reset all read states",
+      "reset_read_states_desc": "Clears saved read states and reloads default sample data.",
+      "theme_mode": "Dark mode",
+      "language": "Language",
+      "done": "Done"
+    },
+    "time": {
+      "am": "AM",
+      "pm": "PM"
+    }
+  }
+}
