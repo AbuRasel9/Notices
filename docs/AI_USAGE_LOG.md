@@ -39,3 +39,16 @@ This log records the actual AI prompts used during the development of **Notice 1
 - Discovered and fixed a Riverpod 3.x nuance via unit/widget testing: Riverpod 3 enables silent automatic retries by default, which hid one-shot load failures; explicitly configured `@Riverpod(retry: _noRetry)` on `NoticeBoardNotifier` so the Error state and manual Retry button display deterministically.
 - Built the complete wireframe-aligned UI (`NoticeScreen`, `NoticeCard`, `NoticeFilterChip`, `NoticeCategoryFilter`, `NoticeUnreadBadge`, `NoticeSkeleton`, `NoticeEmptyState`, `NoticeErrorState`, `NoticeSnackbar`, `NoticeDebugSheet`), GoRouter setup, Light/Dark themes, and English/Bangla localization.
 - Wrote 24 unit and widget tests covering every required scenario, verified `dart format .`, `flutter analyze` (0 issues), `flutter test` (all passing), documentation, and clean Git commit history.
+
+---
+
+## Prompt 4 — Diagnose & Fix Windows Cross-Drive Kotlin Incremental Cache Build Error
+
+**Prompt:**
+> `Execution failed for task ':url_launcher_android:compileDebugKotlin'` / `':shared_preferences_android:compileDebugKotlin'` ... `Could not close incremental caches` ... ata keno error ditece age banglai explain korbe tarpor edit korbe
+> ha ja korar dorkar kore daw
+
+**Outcome & Verification:**
+- Diagnosed the Windows cross-drive (`C:` Pub cache plugins vs `D:` project build directory) Kotlin incremental compiler cache conflict.
+- Added `kotlin.incremental=false` to `android/gradle.properties`.
+- Ran `flutter clean`, `flutter pub get`, and `flutter build apk --debug` — verified `build\app\outputs\flutter-apk\app-debug.apk` compiles cleanly with exit code `0`.
