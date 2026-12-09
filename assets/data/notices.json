@@ -1,0 +1,133 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত হয়েছে",
+      "body_en": "The final term exam routine for Science and Commerce batches has been published. Please download the PDF schedule and review your hall instructions carefully.",
+      "body_bn": "বিজ্ঞান ও ব্যবসায় শিক্ষা বিভাগের চূড়ান্ত পরীক্ষার রুটিন প্রকাশিত হয়েছে। অনুগ্রহ করে পিডিএফ রুটিনটি ডাউনলোড করুন এবং পরীক্ষার নির্দেশাবলি ভালোভাবে পড়ে নিন।",
+      "published_at": "08:30:00",
+      "is_read": false,
+      "attachment_url": "https://10minuteschool.com/notices/exam-routine.pdf",
+      "attachment_label_en": "Exam_Routine_2026.pdf",
+      "attachment_label_bn": "পরীক্ষার_রুটিন_২০২৬.pdf"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যুক্ত হয়েছে",
+      "body_en": "A special Physics problem-solving live session has been added for Thursday at 7:30 PM. Bring your chapter 4 worksheet for interactive Q&A.",
+      "body_bn": "বৃহস্পতিবার সন্ধ্যা ৭:৩০ টায় পদার্থবিজ্ঞানের একটি বিশেষ সমস্যা-সমাধান লাইভ ক্লাস যুক্ত করা হয়েছে। প্রশ্নোত্তর পর্বের জন্য ৪র্থ অধ্যায়ের অনুশীলনী সাথে রাখুন।",
+      "published_at": "10:15:00",
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "classes",
+      "title_en": "Chemistry lecture notes uploaded",
+      "title_bn": "রসায়ন লেকচার শিট আপলোড করা হয়েছে",
+      "body_en": "Updated lecture notes and practice formulas for Organic Chemistry Chapter 11 are now ready in the resources folder.",
+      "body_bn": "জৈব রসায়ন ১১শ অধ্যায়ের হালনাগাদ লেকচার শিট ও অনুশীলনী সূত্রাবলি এখন রিসোর্স ফোল্ডারে পাওয়া যাচ্ছে।",
+      "published_at": "12:20:00",
+      "is_read": false,
+      "attachment_url": "https://10minuteschool.com/resources/chemistry-ch11-notes.pdf",
+      "attachment_label_en": "Organic_Chemistry_Notes.pdf",
+      "attachment_label_bn": "জৈব_রসায়ন_লেকচার_শিট.pdf"
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Weekly quiz results published",
+      "title_bn": "সাপ্তাহিক কুইজের ফলাফল প্রকাশিত",
+      "body_en": "Results and detailed answer explanations for Weekly Quiz 6 are now live. Review your weak topics before next week's mock test.",
+      "body_bn": "সাপ্তাহিক কুইজ ৬-এর ফলাফল এবং বিস্তারিত উত্তর ব্যাখ্যা প্রকাশিত হয়েছে। আগামী সপ্তাহের মক টেস্টের আগে দুর্বল অধ্যায়গুলো ঝালিয়ে নিন।",
+      "published_at": "14:10:00",
+      "is_read": true
+    },
+    {
+      "id": "n_010",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "মাসিক ফি পরিশোধের অনুস্মারক",
+      "body_en": "Friendly reminder: Monthly tuition fees for this term are due by the 15th. Please ignore this notice if you have already completed payment.",
+      "body_bn": "মনে করিয়ে দেওয়া হচ্ছে: চলতি মাসের টিউশন ফি আগামী ১৫ তারিখের মধ্যে পরিশোধ করতে হবে। ইতিমধ্যে পরিশোধ করে থাকলে এই বিজ্ঞপ্তিটি উপেক্ষা করুন।",
+      "published_at": "15:05:00",
+      "is_read": true
+    },
+    {
+      "id": "n_011",
+      "category": "exams",
+      "title_en": "Mock test syllabus updated",
+      "title_bn": "মক টেস্টের সিলেবাস হালনাগাদ",
+      "body_en": "Two additional trigonometry exercises have been included in the upcoming Higher Math mock test syllabus. Check the revised document for exact page numbers.",
+      "body_bn": "আসন্ন উচ্চতর গণিত মক টেস্টের সিলেবাসে ত্রিকোণমিতির দুটি অতিরিক্ত অনুশীলনী যুক্ত করা হয়েছে। সঠিক পৃষ্ঠা নম্বর দেখতে হালনাগাদ নথিটি দেখুন।",
+      "published_at": "18:00:00",
+      "is_read": false,
+      "attachment_url": "https://10minuteschool.com/notices/higher-math-syllabus.pdf",
+      "attachment_label_en": "Higher_Math_Syllabus.pdf",
+      "attachment_label_bn": "উচ্চতর_গণিত_সিলেবাস.pdf"
+    },
+    {
+      "id": "n_012",
+      "category": "general",
+      "title_en": "Parent-teacher feedback session",
+      "title_bn": "অভিভাবক-শিক্ষক মতবিনিময় সভা",
+      "body_en": "An online parent-teacher progress session will be held this Saturday at 8 PM to discuss mid-term study plans and attendance reports.",
+      "body_bn": "মধ্যবর্তী অধ্যয়ন পরিকল্পনা এবং উপস্থিতি প্রতিবেদন নিয়ে আলোচনার জন্য আগামী শনিবার রাত ৮টায় একটি অনলাইন অভিভাবক-শিক্ষক মতবিনিময় সভা অনুষ্ঠিত হবে।",
+      "published_at": "20:15:00",
+      "is_read": true
+    }
+  ]
+}
